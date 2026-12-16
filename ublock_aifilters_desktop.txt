@@ -1,6 +1,14 @@
 www.google.com##.M8OgIe
 www.google.com##.hdzaWe
 
+www.google.*##body > div > div > div:has(.aim-lhs-panel-container, [data-lhsb]):not(:has(form))
+www.google.*##[data-xid="m3fCN"]
+www.google.*##[jsname="lz2xLb"]
+www.google.*##[data-lhsb]
+www.google.*##body > div:has(.aim-lhs-panel-container, [data-lhsb]):style(margin-inline-start: 0 !important; padding-inline-start: 0 !important)
+www.google.*##.plsC5e[jsname="dtlGSb"]:style(margin-inline-start: 0 !important; padding-inline-start: 0 !important)
+www.google.*###gsr.K9MSg:style(margin-inline-start: 0 !important; padding-inline-start: 0 !important)
+
 ! May 24, 2025 https://www.youtube.com
 www.youtube.com###expandable-metadata > .ytd-watch-flexy.style-scope
 
